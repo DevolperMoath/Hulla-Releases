@@ -1,8 +1,8 @@
 {
- "version": "1.3.0",
- "notes": "أول إصدار فيه زر التحديث",
- "file": "files/hulla-1.3.0.tar.gz",
- "size": 8842439,
- "sha256": "ee1159d8e4af8b5fc07340d8f25b8595d999d8fc979f2c60c221654069bed588",
+ "version": "1.4.0",
+ "notes": "• ستايل ليكويد قلاس: زجاج يكسر الخلفية عند الحواف\n• أربع ثيمات وخلفيات جديدة له",
+ "file": "files/hulla-1.4.0.tar.gz",
+ "size": 10113387,
+ "sha256": "481efd07ab39a94d00396655d5bfa1e8acd7e86a9a63274e0e784aca0260cbea",
  "engine": 45
 }
