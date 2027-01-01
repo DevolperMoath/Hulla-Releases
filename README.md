@@ -1,2 +1,9 @@
-# Hulla-Releases
-Hulla downloads and updates
+# حُلّة
+
+برنامج يغيّر شكل سطح مكتب ويندوز 11: ثيمات، زجاج ملوّن، ودجات، شريط مهام، ولوحة علوية للأغنية وكلماتها.
+
+**[حمّل آخر إصدار](https://github.com/DevolperMoath/Hulla-Releases/releases/latest/download/Hulla-Setup.exe)**
+
+البرنامج غير موقّع، فممكن يطلع لك تحذير أزرق أول مرة: اضغط More info ثم Run anyway.
+
+التحديثات بعدها من داخل البرنامج: الإعدادات، ثم "حدّث الآن".
